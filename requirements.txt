@@ -1,0 +1,3 @@
+vflask
+requests
+openai
